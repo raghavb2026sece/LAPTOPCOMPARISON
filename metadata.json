@@ -1,0 +1,6 @@
+{
+  "name": "LAPTOPIQ",
+  "description": "Discover. Compare. Choose Smartly. Smart Laptop Discovery & Comparison Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

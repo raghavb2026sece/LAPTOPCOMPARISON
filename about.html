@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About &amp; Contact — LAPTOPIQ</title>
+    <meta
+      name="description"
+      content="Learn about LAPTOPIQ, supported brands, how the platform works, frequently asked questions, and contact demonstration form."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/about.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="dashboard.html" class="brand-link" aria-label="LAPTOPIQ Home">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="12" rx="2" />
+              <line x1="2" y1="20" x2="22" y2="20" />
+            </svg>
+          </span>
+          <span>LAPTOPIQ</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="dashboard.html" class="nav-link">Home</a>
+          <a href="search.html" class="nav-link">Explore Laptops</a>
+          <a href="compare.html" class="nav-link">Compare</a>
+          <a href="recommendations.html" class="nav-link">Recommendations</a>
+          <a href="about.html" class="nav-link is-active">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="header-user-profile" title="Active Profile">
+            <span class="header-user-avatar" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </span>
+            <span id="header-username" class="header-username">Guest</span>
+          </div>
+
+          <button type="button" class="btn btn-secondary header-logout-btn" data-logout-btn>
+            Logout
+          </button>
+
+          <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="dashboard.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="search.html" class="mobile-nav-link">Explore Laptops</a></li>
+          <li><a href="compare.html" class="mobile-nav-link">Compare</a></li>
+          <li><a href="recommendations.html" class="mobile-nav-link">Recommendations</a></li>
+          <li><a href="about.html" class="mobile-nav-link is-active">About</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+          <span id="mobile-user-name" class="mobile-user-label">Browsing as Guest</span>
+          <button type="button" class="btn btn-secondary mobile-nav-cta" data-logout-btn>Logout</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ================================================================
+           4.1 ABOUT HERO SECTION
+           ================================================================ -->
+      <section class="about-hero">
+        <div class="container about-hero-grid">
+          <div>
+            <span class="about-hero-kicker">Platform Overview</span>
+            <h1 class="about-hero-title">About LAPTOPIQ</h1>
+            <p class="about-hero-subtitle">
+              Making laptop selection simpler, smarter and more transparent.
+            </p>
+            <div class="about-hero-actions">
+              <a href="search.html" class="btn btn-primary">Explore Laptops</a>
+              <a href="recommendations.html" class="btn btn-secondary">Get Recommendations</a>
+            </div>
+          </div>
+
+          <div class="about-hero-visual" aria-hidden="true">
+            <div class="about-schematic-card">
+              <svg viewBox="0 0 380 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="10" width="360" height="120" rx="10" fill="#0B1120" stroke="#334155" />
+                <rect x="28" y="28" width="96" height="84" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.6" />
+                <rect x="142" y="28" width="96" height="84" rx="6" fill="#1E293B" stroke="#334155" />
+                <rect x="256" y="28" width="96" height="84" rx="6" fill="#1E293B" stroke="#8B5CF6" stroke-opacity="0.6" />
+                <rect x="42" y="42" width="54" height="7" rx="3" fill="#60A5FA" />
+                <rect x="42" y="58" width="68" height="5" rx="2" fill="#475569" />
+                <rect x="42" y="70" width="60" height="5" rx="2" fill="#475569" />
+                <rect x="42" y="88" width="46" height="10" rx="3" fill="#22C55E" fill-opacity="0.85" />
+                <rect x="156" y="42" width="54" height="7" rx="3" fill="#94A3B8" />
+                <rect x="156" y="58" width="68" height="5" rx="2" fill="#475569" />
+                <rect x="156" y="70" width="60" height="5" rx="2" fill="#475569" />
+                <rect x="156" y="88" width="46" height="10" rx="3" fill="#3B82F6" fill-opacity="0.85" />
+                <rect x="270" y="42" width="54" height="7" rx="3" fill="#A78BFA" />
+                <rect x="270" y="58" width="68" height="5" rx="2" fill="#475569" />
+                <rect x="270" y="70" width="60" height="5" rx="2" fill="#475569" />
+                <rect x="270" y="88" width="46" height="10" rx="3" fill="#8B5CF6" fill-opacity="0.85" />
+              </svg>
+
+              <div class="about-schematic-metrics">
+                <div class="about-metric-tile">
+                  <span id="about-total-models" class="about-metric-num">50</span>
+                  <span class="about-metric-label">Laptop Models</span>
+                </div>
+                <div class="about-metric-tile">
+                  <span class="about-metric-num">8</span>
+                  <span class="about-metric-label">Major Brands</span>
+                </div>
+                <div class="about-metric-tile">
+                  <span class="about-metric-num">7</span>
+                  <span class="about-metric-label">Dedicated Pages</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.2 WHAT IS LAPTOPIQ? & 4.3 OUR MISSION
+           ================================================================ -->
+      <section class="about-section">
+        <div class="container about-story-grid">
+          <article class="about-story-card">
+            <h2>What Is LAPTOPIQ?</h2>
+            <p>
+              LAPTOPIQ is a laptop discovery and comparison platform designed to
+              help users explore different laptop models, understand their
+              specifications and identify devices that suit their requirements
+              and budget.
+            </p>
+            <p>
+              The platform brings laptop search, specification comparison and
+              smart recommendations together in one place.
+            </p>
+            <p>
+              Our goal is to make laptop selection easier by presenting product
+              information in a simple and understandable format.
+            </p>
+          </article>
+
+          <article class="about-story-card">
+            <h2>Our Mission</h2>
+            <p>
+              Our mission is to make laptop selection easier for students,
+              professionals, gamers and everyday users.
+            </p>
+            <p>
+              We aim to provide a simple platform where people can explore
+              laptops, compare important specifications and make more informed
+              decisions.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.4 OUR FEATURES (6 CARDS)
+           ================================================================ -->
+      <section class="about-section about-section--alt">
+        <div class="container">
+          <div class="about-section-header">
+            <span class="about-section-kicker">Core Capabilities</span>
+            <h2 class="about-section-title">Our Features</h2>
+            <p class="about-section-subtitle">
+              Every module inside LAPTOPIQ is engineered to turn raw spec sheets into practical buying clarity.
+            </p>
+          </div>
+
+          <div class="about-features-grid">
+            <article class="about-feature-card">
+              <div class="about-feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+              </div>
+              <h3>Smart Laptop Search</h3>
+              <p>
+                Filter 50 laptop models simultaneously by brand, demo price bracket, processor series, RAM, SSD storage, graphics, and workload.
+              </p>
+            </article>
+
+            <article class="about-feature-card">
+              <div class="about-feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <line x1="9" y1="9" x2="15" y2="9" />
+                  <line x1="9" y1="13" x2="15" y2="13" />
+                  <line x1="9" y1="17" x2="13" y2="17" />
+                </svg>
+              </div>
+              <h3>Detailed Specifications</h3>
+              <p>
+                Inspect organized hardware sections covering CPU, memory type, storage, graphics, display panel, battery capacity, connectivity, and weight.
+              </p>
+            </article>
+
+            <article class="about-feature-card">
+              <div class="about-feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="7" height="16" rx="1.5" />
+                  <rect x="14" y="4" width="7" height="16" rx="1.5" />
+                </svg>
+              </div>
+              <h3>Side-by-Side Comparison</h3>
+              <p>
+                Queue any two laptops and inspect a 13-row hardware comparison with price differences, balanced overall choice, and category winners.
+              </p>
+            </article>
+
+            <article class="about-feature-card">
+              <div class="about-feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+              </div>
+              <h3>Smart Recommendations</h3>
+              <p>
+                Set your budget and usage goals to rank suitable laptops using a transparent 100-point rule-based scoring formula.
+              </p>
+            </article>
+
+            <article class="about-feature-card">
+              <div class="about-feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </div>
+              <h3>Product Information</h3>
+              <p>
+                Clearly distinguishes demonstration reference pricing from verified manufacturer product pages and handles missing info honestly.
+              </p>
+            </article>
+
+            <article class="about-feature-card">
+              <div class="about-feature-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </div>
+              <h3>User-Friendly Experience</h3>
+              <p>
+                Clean multi-page navigation with readable dark-theme typography, accessible contrast, and responsive layouts from mobile to desktop.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.5 HOW LAPTOPIQ WORKS (4 STEPS)
+           ================================================================ -->
+      <section class="about-section">
+        <div class="container">
+          <div class="about-section-header">
+            <span class="about-section-kicker">Step-by-Step Workflow</span>
+            <h2 class="about-section-title">How LAPTOPIQ Works</h2>
+            <p class="about-section-subtitle">
+              Follow four straightforward steps to narrow fifty laptops down to the model that matches your priorities.
+            </p>
+          </div>
+
+          <div class="about-steps-grid">
+            <article class="about-step-card">
+              <span class="about-step-tag">STEP 1 – EXPLORE</span>
+              <h3>Explore</h3>
+              <p>Browse laptop models from supported brands.</p>
+            </article>
+
+            <article class="about-step-card">
+              <span class="about-step-tag">STEP 2 – FILTER</span>
+              <h3>Filter</h3>
+              <p>Choose according to budget and requirements.</p>
+            </article>
+
+            <article class="about-step-card">
+              <span class="about-step-tag">STEP 3 – COMPARE</span>
+              <h3>Compare</h3>
+              <p>Compare two laptop models side by side.</p>
+            </article>
+
+            <article class="about-step-card">
+              <span class="about-step-tag">STEP 4 – DECIDE</span>
+              <h3>Decide</h3>
+              <p>Understand the advantages and differences before choosing.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.6 SUPPORTED BRANDS (Local SVG & Typographic Brand Marks)
+           ================================================================ -->
+      <section class="about-section about-section--alt">
+        <div class="container">
+          <div class="about-section-header">
+            <span class="about-section-kicker">Supported Manufacturers</span>
+            <h2 class="about-section-title">Supported Brands</h2>
+            <p class="about-section-subtitle">
+              Click any manufacturer below to jump directly to Explore Laptops pre-filtered for that brand.
+            </p>
+          </div>
+
+          <div class="about-brands-grid">
+            <a href="search.html?brand=HP" class="about-brand-card">
+              <div class="about-brand-mark">
+                <span class="about-brand-logo-box" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M9 7v10M9 12h3.5M14 12v5M14 10h2.2a1.8 1.8 0 0 1 0 3.6H14" />
+                  </svg>
+                </span>
+                <span class="about-brand-wordmark about-brand-wordmark--hp">HP</span>
+              </div>
+              <div class="about-brand-footer">
+                <span data-about-brand-count="HP">7 models</span>
+                <span class="about-brand-cta">View Brand</span>
+              </div>
+            </a>
+
+            <a href="search.html?brand=Dell" class="about-brand-card">
+              <div class="about-brand-mark">
+                <span class="about-brand-logo-box" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M8 9.5h2.5a2.5 2.5 0 0 1 0 5H8z" />
+                    <path d="M14.5 9.5l2 5" />
+                  </svg>
+                </span>
+                <span class="about-brand-wordmark">Dell</span>
+              </div>
+              <div class="about-brand-footer">
+                <span data-about-brand-count="Dell">7 models</span>
+                <span class="about-brand-cta">View Brand</span>
+              </div>
+            </a>
+
+            <a href="search.html?brand=Lenovo" class="about-brand-card">
+              <div class="about-brand-mark">
+                <span class="about-brand-logo-box" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="4" y="6" width="16" height="12" rx="2" />
+                    <path d="M9 9v6h6" />
+                  </svg>
+                </span>
+                <span class="about-brand-wordmark">Lenovo</span>
+              </div>
+              <div class="about-brand-footer">
+                <span data-about-brand-count="Lenovo">7 models</span>
+                <span class="about-brand-cta">View Brand</span>
+              </div>
+            </a>
+
+            <a href="search.html?brand=ASUS" class="about-brand-card">
+              <div class="about-brand-mark">
+                <span class="about-brand-logo-box" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 17L10 7l5 10" />
+                    <path d="M7 13h6" />
+                    <path d="M16 10h3.5M16 14h3.5" />
+                  </svg>
+                </span>
+                <span class="about-brand-wordmark about-brand-wordmark--asus">ASUS</span>
+              </div>
+              <div class="about-brand-footer">
+                <span data-about-brand-count="ASUS">7 models</span>
+                <span class="about-brand-cta">View Brand</span>
+              </div>
+            </a>
+
+            <a href="search.html?brand=Acer" class="about-brand-card">
+              <div class="about-brand-mark">
+                <span class="about-brand-logo-box" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9.5" cy="12" r="4" />
+                    <path d="M13.5 8v8" />
+                    <path d="M18.5 9a3 3 0 1 0 0 6" />
+                  </svg>
+                </span>
+                <span class="about-brand-wordmark">Acer</span>
+              </div>
+              <div class="about-brand-footer">
+                <span data-about-brand-count="Acer">6 models</span>
+                <span class="about-brand-cta">View Brand</span>
+              </div>
+            </a>
+
+            <a href="search.html?brand=Apple" class="about-brand-card">
+              <div class="about-brand-mark">
+                <span class="about-brand-logo-box" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 7c2.5 0 4.5 1.8 4.5 5 0 3.4-2 6-4.5 6s-4.5-2.6-4.5-6c0-3.2 2-5 4.5-5z" />
+                    <path d="M12 7c0-2 1.2-3 2.5-3.2" />
+                  </svg>
+                </span>
+                <span class="about-brand-wordmark">Apple</span>
+              </div>
+              <div class="about-brand-footer">
+                <span data-about-brand-count="Apple">6 models</span>
+                <span class="about-brand-cta">View Brand</span>
+              </div>
+            </a>
+
+            <a href="search.html?brand=MSI" class="about-brand-card">
+              <div class="about-brand-mark">
+                <span class="about-brand-logo-box" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 17V7l4.5 6L14 7v10" />
+                    <path d="M18 7v10" />
+                  </svg>
+                </span>
+                <span class="about-brand-wordmark about-brand-wordmark--msi">MSI</span>
+              </div>
+              <div class="about-brand-footer">
+                <span data-about-brand-count="MSI">5 models</span>
+                <span class="about-brand-cta">View Brand</span>
+              </div>
+            </a>
+
+            <a href="search.html?brand=Samsung" class="about-brand-card">
+              <div class="about-brand-mark">
+                <span class="about-brand-logo-box" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <ellipse cx="12" cy="12" rx="9" ry="5.5" transform="rotate(-14 12 12)" />
+                    <path d="M9.5 10.5c0-1 1-1.5 2.5-1.5s2.5.5 2.5 1.4c0 1.6-5 1.2-5 3.1 0 1 1 1.5 2.5 1.5s2.5-.6 2.5-1.5" />
+                  </svg>
+                </span>
+                <span class="about-brand-wordmark about-brand-wordmark--samsung">Samsung</span>
+              </div>
+              <div class="about-brand-footer">
+                <span data-about-brand-count="Samsung">5 models</span>
+                <span class="about-brand-cta">View Brand</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.7 CONTACT SECTION & 4.8 FAQ ACCORDION
+           ================================================================ -->
+      <section class="about-section">
+        <div class="container about-support-grid">
+          <!-- Contact Form Card -->
+          <div class="contact-card">
+            <div class="about-section-header">
+              <span class="about-section-kicker">Feedback &amp; Questions</span>
+              <h2 class="about-section-title">Get in Touch</h2>
+              <p class="about-section-subtitle">
+                Have a question or suggestion? Contact the LAPTOPIQ team.
+              </p>
+            </div>
+
+            <p class="contact-demo-note">
+              Frontend demonstration notice: LAPTOPIQ runs completely in your browser without a mail server or backend delivery service.
+            </p>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="contact-field">
+                <label for="contact-name" class="contact-label">Full Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  class="contact-input"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                />
+                <p id="error-contact-name" class="contact-field-error is-hidden"></p>
+              </div>
+
+              <div class="contact-field">
+                <label for="contact-email" class="contact-label">Email Address</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  class="contact-input"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                />
+                <p id="error-contact-email" class="contact-field-error is-hidden"></p>
+              </div>
+
+              <div class="contact-field">
+                <label for="contact-subject" class="contact-label">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  class="contact-input"
+                  placeholder="What is your question about?"
+                />
+                <p id="error-contact-subject" class="contact-field-error is-hidden"></p>
+              </div>
+
+              <div class="contact-field">
+                <label for="contact-message" class="contact-label">Message</label>
+                <textarea
+                  id="contact-message"
+                  class="contact-textarea"
+                  placeholder="Write your question or suggestion..."
+                ></textarea>
+                <p id="error-contact-message" class="contact-field-error is-hidden"></p>
+              </div>
+
+              <button type="submit" id="contact-submit-btn" class="btn btn-primary">
+                SEND MESSAGE
+              </button>
+
+              <div id="contact-status-banner" class="is-hidden" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Interactive FAQ Accordion Card -->
+          <div class="faq-card">
+            <div class="about-section-header">
+              <span class="about-section-kicker">Frequently Asked Questions</span>
+              <h2 class="about-section-title">FAQ</h2>
+              <p class="about-section-subtitle">
+                Click any question below to expand or collapse its answer.
+              </p>
+            </div>
+
+            <div class="faq-list">
+              <div class="faq-item">
+                <button
+                  type="button"
+                  class="faq-question-btn"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-1"
+                >
+                  <span>Q1. What is LAPTOPIQ?</span>
+                  <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div id="faq-panel-1" class="faq-answer-panel is-hidden">
+                  <p>
+                    LAPTOPIQ is a platform for exploring, comparing and discovering laptops.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button
+                  type="button"
+                  class="faq-question-btn"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-2"
+                >
+                  <span>Q2. Can I compare two laptops?</span>
+                  <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div id="faq-panel-2" class="faq-answer-panel is-hidden">
+                  <p>
+                    Yes. Select two laptops and use the comparison feature.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button
+                  type="button"
+                  class="faq-question-btn"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-3"
+                >
+                  <span>Q3. Can I find laptops according to my budget?</span>
+                  <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div id="faq-panel-3" class="faq-answer-panel is-hidden">
+                  <p>
+                    Yes. Use the Smart Recommendations page.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button
+                  type="button"
+                  class="faq-question-btn"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-4"
+                >
+                  <span>Q4. Are laptop prices live?</span>
+                  <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div id="faq-panel-4" class="faq-answer-panel is-hidden">
+                  <p>
+                    Prices may be sample/demo prices unless independently verified. LAPTOPIQ does not guarantee live retailer pricing.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button
+                  type="button"
+                  class="faq-question-btn"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-5"
+                >
+                  <span>Q5. Does LAPTOPIQ sell laptops?</span>
+                  <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div id="faq-panel-5" class="faq-answer-panel is-hidden">
+                  <p>
+                    No. LAPTOPIQ helps users discover laptop information and may provide links to external retailer product pages.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button
+                  type="button"
+                  class="faq-question-btn"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-6"
+                >
+                  <span>Q6. Are all specifications guaranteed?</span>
+                  <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div id="faq-panel-6" class="faq-answer-panel is-hidden">
+                  <p>
+                    Users should verify product specifications using official manufacturer information.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="dashboard.html" class="brand-link">
+              <span class="brand-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="12" rx="2" />
+                  <line x1="2" y1="20" x2="22" y2="20" />
+                </svg>
+              </span>
+              <span>LAPTOPIQ</span>
+            </a>
+            <p class="footer-brand-desc">Helping users make smarter laptop decisions.</p>
+            <p class="footer-tagline">Discover. Compare. Choose Smartly.</p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Platform Pages</h2>
+            <ul class="footer-links">
+              <li><a href="dashboard.html" class="footer-link">Home</a></li>
+              <li><a href="search.html" class="footer-link">Explore Laptops</a></li>
+              <li><a href="compare.html" class="footer-link">Compare</a></li>
+              <li><a href="recommendations.html" class="footer-link">Recommendations</a></li>
+              <li><a href="about.html" class="footer-link">About</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Account</h2>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Switch User / Login</a></li>
+              <li><a href="search.html" class="footer-link">Browse All Brands</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 LAPTOPIQ. All Rights Reserved.</p>
+          <p class="footer-stage-note">Discover. Compare. Choose Smartly.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script defer src="js/common.js"></script>
+    <script defer src="js/laptops-data.js"></script>
+    <script defer src="js/about.js"></script>
+  </body>
+</html>

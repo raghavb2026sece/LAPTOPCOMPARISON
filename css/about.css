@@ -1,0 +1,553 @@
+/* ==========================================================================
+   LAPTOPIQ - Stage 7 About, Supported Brands, Contact Demo & FAQ Stylesheet
+   ========================================================================== */
+
+.about-hero {
+  position: relative;
+  padding-block: 58px 46px;
+  background: radial-gradient(circle at 82% 16%, rgba(139, 92, 246, 0.14), transparent 44%),
+    radial-gradient(circle at 14% 12%, rgba(59, 130, 246, 0.14), transparent 42%),
+    var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.about-hero-kicker {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #60A5FA;
+}
+
+.about-hero-title {
+  margin: 0 0 14px;
+  max-width: 18ch;
+  text-wrap: balance;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  color: var(--color-text);
+}
+
+.about-hero-subtitle {
+  margin: 0 0 24px;
+  max-width: 54ch;
+  font-size: 1.05rem;
+  color: var(--color-text-secondary);
+}
+
+.about-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.about-hero-visual {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.about-schematic-card {
+  width: 100%;
+  max-width: 470px;
+  padding: 22px;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.about-schematic-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.about-metric-tile {
+  padding: 12px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.about-metric-num {
+  display: block;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #60A5FA;
+}
+
+.about-metric-label {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+/* Shared Section Spacing */
+.about-section {
+  padding-block: 56px;
+}
+
+.about-section--alt {
+  background-color: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about-section-header {
+  max-width: 680px;
+  margin-bottom: 30px;
+}
+
+.about-section-kicker {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #60A5FA;
+}
+
+.about-section-title {
+  margin: 0 0 10px;
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.about-section-subtitle {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--color-text-secondary);
+}
+
+/* ==========================================================================
+   4.2 What Is LAPTOPIQ? & 4.3 Our Mission
+   ========================================================================== */
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+}
+
+.about-story-card {
+  padding: 28px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.about-story-card h2 {
+  margin: 0 0 14px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.about-story-card p {
+  margin: 0 0 14px;
+  font-size: 0.96rem;
+  color: var(--color-text-secondary);
+}
+
+.about-story-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   4.4 Our Features (6 Cards)
+   ========================================================================== */
+.about-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about-feature-card {
+  padding: 24px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.about-feature-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-hover);
+}
+
+.about-feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 14px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.16), rgba(139, 92, 246, 0.16));
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  color: #60A5FA;
+}
+
+.about-feature-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.about-feature-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+/* ==========================================================================
+   4.5 How LAPTOPIQ Works (4 Steps)
+   ========================================================================== */
+.about-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.about-step-card {
+  padding: 24px 20px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.about-step-tag {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #60A5FA;
+}
+
+.about-step-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.about-step-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+/* ==========================================================================
+   4.6 Supported Brands (Local SVG/Typographic Wordmarks)
+   ========================================================================== */
+.about-brands-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.about-brand-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 20px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.about-brand-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-hover);
+}
+
+.about-brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-brand-logo-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  color: #F8FAFC;
+  flex-shrink: 0;
+}
+
+.about-brand-wordmark {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--color-text);
+}
+
+.about-brand-wordmark--hp {
+  letter-spacing: 0.04em;
+}
+
+.about-brand-wordmark--asus {
+  letter-spacing: 0.08em;
+}
+
+.about-brand-wordmark--msi {
+  letter-spacing: 0.06em;
+}
+
+.about-brand-wordmark--samsung {
+  letter-spacing: 0.03em;
+}
+
+.about-brand-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  color: var(--color-text-secondary);
+}
+
+.about-brand-cta {
+  color: #60A5FA;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   4.7 Contact Section & 4.8 FAQ Accordion Layout
+   ========================================================================== */
+.about-support-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.contact-card,
+.faq-card {
+  padding: 28px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.contact-demo-note {
+  margin: 0 0 20px;
+  padding: 12px 14px;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.86rem;
+  color: var(--color-text-secondary);
+}
+
+.contact-form {
+  display: grid;
+  gap: 16px;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.contact-input,
+.contact-textarea {
+  width: 100%;
+  padding: 11px 14px;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 0.9375rem;
+  color: var(--color-text);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.contact-input {
+  min-height: 44px;
+}
+
+.contact-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-input:focus,
+.contact-textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.22);
+}
+
+.contact-input.is-invalid,
+.contact-textarea.is-invalid {
+  border-color: var(--color-error);
+}
+
+.contact-field-error {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #FCA5A5;
+}
+
+.contact-status-banner {
+  margin-top: 6px;
+  padding: 13px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.contact-status-banner--info {
+  background-color: var(--color-warning-bg);
+  border: 1px solid var(--color-warning-border);
+  color: #FDE68A;
+}
+
+.contact-status-banner--error {
+  background-color: var(--color-error-bg);
+  border: 1px solid var(--color-error-border);
+  color: #FCA5A5;
+}
+
+/* FAQ Accordion */
+.faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.faq-question-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 52px;
+  padding: 14px 18px;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.faq-question-btn:hover {
+  background-color: rgba(59, 130, 246, 0.08);
+}
+
+.faq-chevron {
+  flex-shrink: 0;
+  color: var(--color-text-secondary);
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.faq-question-btn[aria-expanded='true'] .faq-chevron {
+  transform: rotate(180deg);
+  color: #60A5FA;
+}
+
+.faq-answer-panel {
+  padding: 0 18px 16px;
+  font-size: 0.92rem;
+  color: var(--color-text-secondary);
+  border-top: 1px solid var(--color-border-soft);
+}
+
+.faq-answer-panel p {
+  margin: 12px 0 0;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .about-steps-grid,
+  .about-brands-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .about-hero-grid,
+  .about-story-grid,
+  .about-support-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-visual {
+    justify-content: flex-start;
+  }
+
+  .about-schematic-card {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-features-grid,
+  .about-steps-grid,
+  .about-brands-grid,
+  .about-schematic-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .about-story-card,
+  .contact-card,
+  .faq-card {
+    padding: 20px 18px;
+  }
+
+  .about-hero-actions .btn,
+  .contact-form .btn {
+    width: 100%;
+  }
+}

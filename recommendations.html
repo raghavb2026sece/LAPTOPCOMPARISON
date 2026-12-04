@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Recommendations — LAPTOPIQ</title>
+    <meta
+      name="description"
+      content="Tell LAPTOPIQ your budget and usage requirements to discover laptops matched by transparent rule-based suitability scoring."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/recommendations.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="dashboard.html" class="brand-link" aria-label="LAPTOPIQ Home">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="12" rx="2" />
+              <line x1="2" y1="20" x2="22" y2="20" />
+            </svg>
+          </span>
+          <span>LAPTOPIQ</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="dashboard.html" class="nav-link">Home</a>
+          <a href="search.html" class="nav-link">Explore Laptops</a>
+          <a href="compare.html" class="nav-link">Compare</a>
+          <a href="recommendations.html" class="nav-link is-active">Recommendations</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="header-user-profile" title="Active Profile">
+            <span class="header-user-avatar" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </span>
+            <span id="header-username" class="header-username">Guest</span>
+          </div>
+
+          <button type="button" class="btn btn-secondary header-logout-btn" data-logout-btn>
+            Logout
+          </button>
+
+          <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="dashboard.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="search.html" class="mobile-nav-link">Explore Laptops</a></li>
+          <li><a href="compare.html" class="mobile-nav-link">Compare</a></li>
+          <li><a href="recommendations.html" class="mobile-nav-link is-active">Recommendations</a></li>
+          <li><a href="about.html" class="mobile-nav-link">About</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+          <span id="mobile-user-name" class="mobile-user-label">Browsing as Guest</span>
+          <button type="button" class="btn btn-secondary mobile-nav-cta" data-logout-btn>Logout</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ================================================================
+           3.1 RECOMMENDATION HERO SECTION
+           ================================================================ -->
+      <section class="rec-hero">
+        <div class="container rec-hero-grid">
+          <div>
+            <span class="rec-hero-kicker">Rule-Based Smart Recommendation System</span>
+            <h1 class="rec-hero-title">Find Your Perfect Laptop</h1>
+            <p class="rec-hero-subtitle">
+              Tell us your budget and requirements. LAPTOPIQ will help you
+              discover laptops that match your needs.
+            </p>
+            <div class="rec-hero-meta">
+              <span>50 Verified Models</span>
+              <span class="rec-hero-meta-sep" aria-hidden="true">·</span>
+              <span>100-Point Rule-Based Matching</span>
+              <span class="rec-hero-meta-sep" aria-hidden="true">·</span>
+              <span>Transparent Hardware Explanations</span>
+            </div>
+          </div>
+
+          <!-- Technology-themed CSS/SVG schematic (no fake laptop product photos) -->
+          <div class="rec-hero-visual" aria-hidden="true">
+            <div class="rec-illustration-card">
+              <div class="rec-illustration-header">
+                <span class="rec-illustration-title">Preference Scoring Matrix</span>
+                <span>100 Points Max</span>
+              </div>
+
+              <div class="rec-illustration-svg-box">
+                <svg viewBox="0 0 380 155" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="8" y="10" width="112" height="135" rx="8" fill="#111827" stroke="#334155" />
+                  <rect x="20" y="24" width="60" height="7" rx="3" fill="#60A5FA" />
+                  <rect x="20" y="42" width="88" height="16" rx="4" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.55" />
+                  <rect x="20" y="66" width="88" height="16" rx="4" fill="#1E293B" stroke="#334155" />
+                  <rect x="20" y="90" width="88" height="16" rx="4" fill="#1E293B" stroke="#8B5CF6" stroke-opacity="0.55" />
+                  <rect x="20" y="114" width="72" height="14" rx="4" fill="#1E293B" stroke="#334155" />
+
+                  <path d="M126 50 H164" stroke="#3B82F6" stroke-width="2" stroke-dasharray="4 4" />
+                  <path d="M126 78 H164" stroke="#8B5CF6" stroke-width="2" />
+                  <path d="M126 104 H164" stroke="#22C55E" stroke-width="2" stroke-dasharray="4 4" />
+
+                  <circle cx="192" cy="78" r="24" fill="#1E293B" stroke="#3B82F6" stroke-width="1.8" />
+                  <path d="M183 78 L190 85 L203 71" stroke="#22C55E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+
+                  <path d="M220 78 H254" stroke="#3B82F6" stroke-width="2" />
+
+                  <rect x="256" y="10" width="116" height="135" rx="8" fill="#111827" stroke="#3B82F6" stroke-opacity="0.6" />
+                  <rect x="270" y="24" width="88" height="8" rx="3" fill="#F8FAFC" fill-opacity="0.85" />
+                  <rect x="270" y="42" width="54" height="6" rx="3" fill="#22C55E" />
+                  <rect x="270" y="60" width="88" height="32" rx="5" fill="#1E293B" stroke="#334155" />
+                  <rect x="270" y="102" width="88" height="12" rx="3" fill="#3B82F6" fill-opacity="0.8" />
+                  <rect x="270" y="120" width="66" height="10" rx="3" fill="#334155" />
+                </svg>
+              </div>
+
+              <div class="rec-weight-summary">
+                <div class="rec-weight-tile">
+                  <span class="rec-weight-num">30 pts</span>
+                  <span class="rec-weight-label">Usage Fit</span>
+                </div>
+                <div class="rec-weight-tile">
+                  <span class="rec-weight-num">25 pts</span>
+                  <span class="rec-weight-label">Budget Match</span>
+                </div>
+                <div class="rec-weight-tile">
+                  <span class="rec-weight-num">45 pts</span>
+                  <span class="rec-weight-label">Core Hardware</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           3.2 PREFERENCE FORM & 3.5 RESULTS WORKSPACE
+           ================================================================ -->
+      <section class="rec-workspace">
+        <div class="container">
+          <div class="rec-form-card">
+            <div class="rec-form-head">
+              <div>
+                <h2 class="rec-form-title">Set Your Laptop Preferences</h2>
+                <p class="rec-form-subtitle">
+                  Choose a target budget, select one or more workloads, and optionally lock preferred specs.
+                </p>
+              </div>
+            </div>
+
+            <form id="recommendation-form" novalidate>
+              <div class="rec-form-grid">
+                <!-- A. BUDGET -->
+                <fieldset class="rec-fieldset">
+                  <legend class="rec-legend">A. Budget (Demo INR)</legend>
+                  <p class="rec-field-hint">
+                    Pick a quick budget bracket or enter exact custom minimum and maximum amounts.
+                  </p>
+
+                  <div class="budget-options-grid">
+                    <label class="choice-tile">
+                      <input type="radio" name="budgetPreset" value="any" checked />
+                      <span>Any Budget</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="radio" name="budgetPreset" value="under-30000" />
+                      <span>Under ₹30,000</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="radio" name="budgetPreset" value="30000-50000" />
+                      <span>₹30,000 – ₹50,000</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="radio" name="budgetPreset" value="50000-70000" />
+                      <span>₹50,000 – ₹70,000</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="radio" name="budgetPreset" value="70000-100000" />
+                      <span>₹70,000 – ₹1,00,000</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="radio" name="budgetPreset" value="100000-150000" />
+                      <span>₹1,00,000 – ₹1,50,000</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="radio" name="budgetPreset" value="above-150000" />
+                      <span>Above ₹1,50,000</span>
+                    </label>
+                  </div>
+
+                  <div class="custom-budget-row">
+                    <div class="rec-input-group">
+                      <label for="rec-min-budget" class="rec-label">Custom Min Budget (₹)</label>
+                      <input
+                        type="number"
+                        id="rec-min-budget"
+                        class="rec-control"
+                        min="0"
+                        step="1000"
+                        placeholder="e.g. 40000"
+                      />
+                    </div>
+                    <div class="rec-input-group">
+                      <label for="rec-max-budget" class="rec-label">Custom Max Budget (₹)</label>
+                      <input
+                        type="number"
+                        id="rec-max-budget"
+                        class="rec-control"
+                        min="0"
+                        step="1000"
+                        placeholder="e.g. 90000"
+                      />
+                    </div>
+                  </div>
+                </fieldset>
+
+                <!-- B. USAGE -->
+                <fieldset class="rec-fieldset">
+                  <legend class="rec-legend">B. Primary Usage</legend>
+                  <p class="rec-field-hint">
+                    Select one or more workloads so LAPTOPIQ adjusts hardware weights accordingly.
+                  </p>
+
+                  <div class="usage-options-grid">
+                    <label class="choice-tile">
+                      <input type="checkbox" name="recUsage" value="Student" />
+                      <span>Student</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="checkbox" name="recUsage" value="Programming" />
+                      <span>Programming</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="checkbox" name="recUsage" value="Gaming" />
+                      <span>Gaming</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="checkbox" name="recUsage" value="Office Work" />
+                      <span>Office Work</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="checkbox" name="recUsage" value="Video Editing" />
+                      <span>Video Editing</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="checkbox" name="recUsage" value="Graphic Design" />
+                      <span>Graphic Design</span>
+                    </label>
+                    <label class="choice-tile">
+                      <input type="checkbox" name="recUsage" value="General Use" />
+                      <span>General Use</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <!-- C-G. BRAND, RAM, STORAGE, PROCESSOR, GRAPHICS -->
+                <div class="specs-select-grid">
+                  <div class="rec-input-group">
+                    <label for="rec-brand" class="rec-label">C. Preferred Brand</label>
+                    <select id="rec-brand" class="rec-control">
+                      <option value="Any">Any Brand</option>
+                      <option value="HP">HP</option>
+                      <option value="Dell">Dell</option>
+                      <option value="Lenovo">Lenovo</option>
+                      <option value="ASUS">ASUS</option>
+                      <option value="Acer">Acer</option>
+                      <option value="Apple">Apple</option>
+                      <option value="MSI">MSI</option>
+                      <option value="Samsung">Samsung</option>
+                    </select>
+                  </div>
+
+                  <div class="rec-input-group">
+                    <label for="rec-ram" class="rec-label">D. RAM</label>
+                    <select id="rec-ram" class="rec-control">
+                      <option value="Any">Any</option>
+                      <option value="8">8 GB</option>
+                      <option value="16">16 GB</option>
+                      <option value="32">32 GB</option>
+                      <option value="64">64 GB</option>
+                    </select>
+                  </div>
+
+                  <div class="rec-input-group">
+                    <label for="rec-storage" class="rec-label">E. Storage</label>
+                    <select id="rec-storage" class="rec-control">
+                      <option value="Any">Any</option>
+                      <option value="256 GB SSD">256 GB SSD</option>
+                      <option value="512 GB SSD">512 GB SSD</option>
+                      <option value="1 TB SSD">1 TB SSD</option>
+                      <option value="2 TB SSD">2 TB SSD</option>
+                    </select>
+                  </div>
+
+                  <div class="rec-input-group">
+                    <label for="rec-processor" class="rec-label">F. Processor</label>
+                    <select id="rec-processor" class="rec-control">
+                      <option value="Any">Any</option>
+                      <option value="Intel Core i3">Intel Core i3</option>
+                      <option value="Intel Core i5">Intel Core i5</option>
+                      <option value="Intel Core i7">Intel Core i7</option>
+                      <option value="Intel Core i9">Intel Core i9</option>
+                      <option value="AMD Ryzen 5">AMD Ryzen 5</option>
+                      <option value="AMD Ryzen 7">AMD Ryzen 7</option>
+                      <option value="AMD Ryzen 9">AMD Ryzen 9</option>
+                      <option value="Apple M-series">Apple M-series</option>
+                    </select>
+                  </div>
+
+                  <div class="rec-input-group">
+                    <label for="rec-graphics" class="rec-label">G. Graphics</label>
+                    <select id="rec-graphics" class="rec-control">
+                      <option value="Any">Any</option>
+                      <option value="Integrated Graphics">Integrated Graphics</option>
+                      <option value="Dedicated Graphics">Dedicated Graphics</option>
+                      <option value="NVIDIA GTX">NVIDIA GTX</option>
+                      <option value="NVIDIA RTX">NVIDIA RTX</option>
+                      <option value="AMD Radeon">AMD Radeon</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div id="rec-form-error" class="rec-form-error is-hidden" role="alert"></div>
+
+              <div class="rec-form-actions">
+                <button type="submit" id="rec-submit-btn" class="btn btn-primary rec-submit-btn">
+                  GET MY RECOMMENDATIONS
+                </button>
+                <button type="button" id="rec-reset-btn" class="btn btn-secondary">
+                  RESET PREFERENCES
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- RESULTS AREA (Revealed when GET MY RECOMMENDATIONS is clicked) -->
+          <div id="rec-results-section" class="rec-results-section is-hidden" aria-live="polite">
+            <div class="rec-results-bar">
+              <div>
+                <h2 class="rec-results-heading">YOUR RECOMMENDED LAPTOPS</h2>
+                <p id="rec-results-summary" class="rec-results-summary"></p>
+              </div>
+              <div class="rec-sort-wrap">
+                <label for="rec-sort-select" class="rec-label">Sort Results</label>
+                <select id="rec-sort-select" class="rec-control rec-sort-select">
+                  <option value="best-match">Best Match</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="ram-desc">Highest RAM</option>
+                  <option value="usage-best">Best for Selected Usage</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="rec-compare-bar">
+              <div class="rec-compare-left">
+                <span id="rec-compare-count" class="rec-compare-count">Compare Selected: 0/2</span>
+                <span id="rec-compare-names" class="rec-compare-names">Select up to two laptops to compare.</span>
+              </div>
+              <a href="compare.html" class="btn btn-secondary btn-sm">Go to Compare</a>
+            </div>
+
+            <div id="rec-compare-feedback" class="is-hidden" aria-live="polite"></div>
+            <div id="rec-status-banners"></div>
+            <div id="rec-cards-grid" class="rec-cards-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           3.8 HOW LAPTOPIQ RECOMMENDS LAPTOPS
+           ================================================================ -->
+      <section class="rec-explain-section">
+        <div class="container">
+          <div class="rec-explain-header">
+            <span class="rec-explain-kicker">Transparent Rule-Based Scoring</span>
+            <h2 class="rec-explain-title">HOW LAPTOPIQ RECOMMENDS LAPTOPS</h2>
+            <p class="rec-explain-subtitle">
+              LAPTOPIQ uses a transparent rule-based smart recommendation system across verified hardware fields—never machine learning black boxes or fabricated benchmarks.
+            </p>
+          </div>
+
+          <div class="rec-explain-grid">
+            <article class="rec-explain-card">
+              <span class="rec-explain-weight">Base 25 Points</span>
+              <h3>Budget Compatibility</h3>
+              <p>
+                Checks whether a laptop falls cleanly inside your chosen price bracket or custom range using reference demo prices, without penalizing affordable options.
+              </p>
+            </article>
+
+            <article class="rec-explain-card">
+              <span class="rec-explain-weight">Base 30 Points</span>
+              <h3>Usage Suitability</h3>
+              <p>
+                Matches your selected workloads (such as Gaming, Programming, Student, or Video Editing) and dynamically shifts weights toward what matters most for that task.
+              </p>
+            </article>
+
+            <article class="rec-explain-card">
+              <span class="rec-explain-weight">Base 15 Points</span>
+              <h3>Processor Selection</h3>
+              <p>
+                Evaluates processor family and performance tier (from Core i3 / Ryzen 3 up to Core i9, Ryzen 9, and Apple M3 Pro) against everyday or heavy compute needs.
+              </p>
+            </article>
+
+            <article class="rec-explain-card">
+              <span class="rec-explain-weight">Base 10 Points</span>
+              <h3>RAM Requirements</h3>
+              <p>
+                Verifies memory capacity (8 GB to 64 GB) so multitaskers, developers, and editors get sufficient headroom for IDEs, tabs, and creative apps.
+              </p>
+            </article>
+
+            <article class="rec-explain-card">
+              <span class="rec-explain-weight">Base 10 Points</span>
+              <h3>Storage Requirements</h3>
+              <p>
+                Checks SSD capacity (256 GB to 2 TB SSD) to ensure enough fast storage for operating systems, applications, and project files.
+              </p>
+            </article>
+
+            <article class="rec-explain-card">
+              <span class="rec-explain-weight">Base 10 Points (Up to 25 for Gaming)</span>
+              <h3>Graphics Requirements</h3>
+              <p>
+                Balances integrated GPUs (ideal for battery life and office work) against dedicated NVIDIA GTX/RTX GPUs needed for 3D gaming and rendering.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="dashboard.html" class="brand-link">
+              <span class="brand-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="12" rx="2" />
+                  <line x1="2" y1="20" x2="22" y2="20" />
+                </svg>
+              </span>
+              <span>LAPTOPIQ</span>
+            </a>
+            <p class="footer-brand-desc">Helping users make smarter laptop decisions.</p>
+            <p class="footer-tagline">Discover. Compare. Choose Smartly.</p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Platform Pages</h2>
+            <ul class="footer-links">
+              <li><a href="dashboard.html" class="footer-link">Home</a></li>
+              <li><a href="search.html" class="footer-link">Explore Laptops</a></li>
+              <li><a href="compare.html" class="footer-link">Compare</a></li>
+              <li><a href="recommendations.html" class="footer-link">Recommendations</a></li>
+              <li><a href="about.html" class="footer-link">About</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Account</h2>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Switch User / Login</a></li>
+              <li><a href="search.html" class="footer-link">Browse All Brands</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="footer-copyright">© 2026 LAPTOPIQ. All Rights Reserved.</p>
+          <p class="footer-stage-note">Discover. Compare. Choose Smartly.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script defer src="js/common.js"></script>
+    <script defer src="js/laptops-data.js"></script>
+    <script defer src="js/recommendations.js"></script>
+  </body>
+</html>

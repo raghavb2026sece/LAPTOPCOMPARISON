@@ -1,0 +1,468 @@
+/* ==========================================================================
+   LAPTOPIQ - Stage 4 Laptop Details Page Styles
+   ========================================================================== */
+
+.details-main {
+  padding-block: 32px 76px;
+}
+
+/* Breadcrumb Bar */
+.details-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.details-breadcrumb a {
+  color: #60A5FA;
+  transition: color var(--transition-fast);
+}
+
+.details-breadcrumb a:hover {
+  color: #93C5FD;
+  text-decoration: underline;
+}
+
+.breadcrumb-sep {
+  color: #475569;
+}
+
+/* Error / Not Found State */
+.details-not-found {
+  max-width: 640px;
+  margin: 48px auto;
+  padding: 40px 32px;
+  text-align: center;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.details-not-found-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background-color: rgba(59, 130, 246, 0.14);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  color: #60A5FA;
+}
+
+.details-not-found h1 {
+  margin: 0 0 10px;
+  font-size: 1.625rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.details-not-found p {
+  margin: 0 0 24px;
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+}
+
+/* Top Product Summary Grid */
+.details-hero-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 32px;
+  padding: 28px;
+  margin-bottom: 32px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.details-media-stage {
+  position: relative;
+  min-height: 360px;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.details-media-img {
+  width: 100%;
+  height: 100%;
+  max-height: 360px;
+  object-fit: contain;
+}
+
+.details-image-unavailable {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--color-text-secondary);
+}
+
+.details-image-unavailable svg {
+  width: 48px;
+  height: 48px;
+  color: #475569;
+}
+
+.details-unavailable-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.details-unavailable-sub {
+  font-size: 0.8125rem;
+  color: #64748B;
+}
+
+/* Right Product Summary Column */
+.details-summary-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.details-brand-line {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #60A5FA;
+  margin-bottom: 8px;
+}
+
+.details-model-title {
+  margin: 0 0 14px;
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.details-price-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.details-price-value {
+  font-family: var(--font-mono);
+  font-size: 1.625rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text);
+}
+
+.details-price-note {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+.details-description {
+  margin: 0 0 20px;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+/* Quick Highlights Strip */
+.details-quick-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.quick-spec-item {
+  padding: 10px 12px;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.quick-spec-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 2px;
+}
+
+.quick-spec-val {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* Action Buttons & Compare Feedback */
+.details-actions-block {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.details-primary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.details-feedback {
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.details-feedback-success {
+  background-color: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
+  color: #86EFAC;
+}
+
+.details-feedback-warning {
+  background-color: var(--color-warning-bg);
+  border: 1px solid var(--color-warning-border);
+  color: #FCD34D;
+}
+
+.details-external-panel {
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border);
+}
+
+.details-external-heading {
+  margin: 0 0 10px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.details-external-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.btn-external {
+  background-color: rgba(59, 130, 246, 0.12);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  color: #93C5FD;
+}
+
+.btn-external:hover {
+  background-color: rgba(59, 130, 246, 0.22);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.details-external-disclaimer {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #64748B;
+}
+
+/* ==========================================================================
+   Complete Specifications Sections
+   ========================================================================== */
+.details-section-header {
+  margin: 0 0 18px;
+}
+
+.details-section-title {
+  margin: 0 0 4px;
+  font-size: 1.375rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--color-text);
+}
+
+.details-section-subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+.specs-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.spec-group-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.spec-group-card--wide {
+  grid-column: 1 / -1;
+}
+
+.spec-group-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.spec-group-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background-color: rgba(59, 130, 246, 0.14);
+  color: #60A5FA;
+}
+
+.spec-rows-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.spec-detail-row {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr);
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.55);
+  font-size: 0.875rem;
+}
+
+.spec-detail-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.spec-detail-label {
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.spec-detail-value {
+  margin: 0;
+  color: var(--color-text);
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.spec-detail-value.is-muted {
+  color: #64748B;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   Suitability Section ("Who Is This Laptop Suitable For?")
+   ========================================================================== */
+.suitability-section {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+}
+
+.suitability-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.suitability-card {
+  padding: 18px;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.suitability-card-title {
+  margin: 0 0 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #86EFAC;
+}
+
+.suitability-card-desc {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+@media (max-width: 960px) {
+  .details-hero-card {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .details-media-stage {
+    min-height: 280px;
+  }
+
+  .specs-groups-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .suitability-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .details-quick-specs {
+    grid-template-columns: 1fr;
+  }
+
+  .spec-detail-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .suitability-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .details-primary-actions .btn,
+  .details-external-links .btn {
+    width: 100%;
+  }
+}
